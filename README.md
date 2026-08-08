@@ -58,3 +58,5 @@ Documentação da API: `http://127.0.0.1:8000/docs`.
 - métricas adequadas para classificação desbalanceada;
 - testes e integração contínua;
 - arquivos grandes e artefatos fora do Git.
+
+Desenvolvido por Alexandre persi (☞ﾟヮﾟ)☞
