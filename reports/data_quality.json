@@ -1,0 +1,30 @@
+{
+  "rows": 7043,
+  "columns": 21,
+  "missing_columns": [],
+  "unexpected_columns": [],
+  "exact_duplicate_rows": 0,
+  "duplicate_customer_ids": 0,
+  "null_cells_as_loaded": 0,
+  "blank_total_charges": 11,
+  "invalid_total_charges_after_cast": 11,
+  "target_counts": {
+    "No": 5174,
+    "Yes": 1869
+  },
+  "target_rate": 0.26537,
+  "invalid_target_values": [],
+  "tenure_range": [
+    0,
+    72
+  ],
+  "monthly_charges_range": [
+    18.25,
+    118.75
+  ],
+  "negative_numeric_values": {
+    "tenure": 0,
+    "MonthlyCharges": 0
+  },
+  "ready_for_preprocessing": true
+}
